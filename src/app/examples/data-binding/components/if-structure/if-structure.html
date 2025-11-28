@@ -1,0 +1,17 @@
+<h2>&#64;if structure</h2>
+
+@if (toggleText) {
+    <p>
+        This is an example of if structure, please press the button to change the text
+    </p>
+}
+
+@else {
+
+    <p>
+        This is another text for else case.
+    </p>
+}
+
+
+<button (click)="toggleText = !toggleText">Toggle text</button>
